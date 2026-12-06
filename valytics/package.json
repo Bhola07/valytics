@@ -1,0 +1,18 @@
+{
+  "name": "valytics",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal VALORANT performance dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check lib/riot.js && node --check lib/service.js && node --check lib/store.js && node --check lib/mock.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
